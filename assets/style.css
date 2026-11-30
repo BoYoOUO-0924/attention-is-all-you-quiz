@@ -219,7 +219,7 @@ h1{margin:0;font-family:var(--f-display);font-weight:900;font-size:clamp(30px,6v
 
 @media (max-width:820px){
   .quiz-grid,.import{grid-template-columns:minmax(0,1fr)}
-  .sheet{position:static}
+  .sheet{position:relative} /* 不用 static：::before 的條紋要以答案卡為定位基準 */
   .cells{grid-template-columns:repeat(auto-fill,minmax(38px,1fr));max-height:none}
   .score{grid-template-columns:minmax(0,1fr)}
   .brow{grid-template-columns:80px minmax(0,1fr) 64px}
